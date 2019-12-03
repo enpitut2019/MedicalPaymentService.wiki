@@ -1,3 +1,13 @@
-リンク
+## [Home](https://github.com/enpitut2019/MedicalPaymentService/wiki)
 
-[ディレクトリ構造](https://github.com/enpitut2019/MedicalPaymentService/wiki/%E3%83%87%E3%82%A3%E3%83%AC%E3%82%AF%E3%83%88%E3%83%AA%E6%A7%8B%E9%80%A0)
+詳細（リンク貼る）
+* smartcontract
+* hospital-client
+* patient-client
+* erc20token-sender
+* cloud-function
+
+仕様
+* 全体の構成
+* 暗号化
+* 
